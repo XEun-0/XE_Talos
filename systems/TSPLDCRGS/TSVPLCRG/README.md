@@ -1,3 +1,8 @@
+<!-- 
+------------------------------------------------------
+XEun-0 2026 https://github.com/XEun-0/XE_Talos 
+------------------------------------------------------
+-->
 This is the Talos Vertical Payload and Carriage Software
 
 To build the tester2 platform

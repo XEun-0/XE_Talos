@@ -1,4 +1,7 @@
 version: "3.8"
+# ------------------------------------------------------
+# XEun-0 2026 https://github.com/XEun-0/XE_Talos
+# ------------------------------------------------------
 
 services:
   pio_xe_talos:
@@ -13,6 +16,7 @@ services:
     image: platformio-dev
     devices:
       - "/dev/ttyACM0:/dev/ttyACM0"
+      # - "/dev:/dev"
     volumes:
       - "../../:/workspace"
     stdin_open: true    # Equivalent to -it

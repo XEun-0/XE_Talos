@@ -1,3 +1,7 @@
+/** 
+ * XEun-0 2026 https://github.com/XEun-0/XE_Talos
+ */
+
 #include "vertActInterface.h"
 
 hw_timer_t         *timer           = NULL;

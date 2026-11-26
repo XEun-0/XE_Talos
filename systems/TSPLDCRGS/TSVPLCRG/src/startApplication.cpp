@@ -1,3 +1,9 @@
+/** 
+ * ------------------------------------------------------
+ * XEun-0 2026 https://github.com/XEun-0/XE_Talos
+ * ------------------------------------------------------
+ */
+
 #include <Arduino.h>
 #include <Wire.h>
 #include <Adafruit_BNO055.h>

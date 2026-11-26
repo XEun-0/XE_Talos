@@ -1,3 +1,9 @@
+/** 
+ * ------------------------------------------------------
+ * XEun-0 2026 https://github.com/XEun-0/XE_Talos
+ * ------------------------------------------------------
+ */
+
 #include "sensorInterface.h"
 #include "taskGlobals.h"        // gSensorQueue
 
